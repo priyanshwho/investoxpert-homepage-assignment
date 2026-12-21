@@ -37,7 +37,7 @@ export default function PropertySearch() {
       <form className="search-form" onSubmit={search}>
         <label className="search-type">
           <span>Type</span>
-          <select aria-label="Property type" value={type} onChange={(e) => setType(e.target.value)}>
+          <select aria-label="Property type" value={type} onChange={(e) => setType(e.target.value)} style={{ width: "fit-content", maxWidth: "100%" }}>
             <option>Residential</option>
             <option>Commercial</option>
             <option>Plot</option>
