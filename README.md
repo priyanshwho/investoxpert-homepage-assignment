@@ -1,6 +1,6 @@
-# InvestoXpert homepage assignment
+# InvestoXpert Homepage Assignment
 
-A responsive homepage prototype based on the provided InvestoXpert Figma design, built with Next.js App Router, TypeScript, React, and Tailwind CSS.
+A responsive homepage implementation based on the supplied InvestoXpert Figma design, built with **Next.js 16 App Router**, **React 19**, **TypeScript**, and **Tailwind CSS v4**.
 
 ## Run locally
 
@@ -8,30 +8,48 @@ Use Node.js 20.9 or later.
 
 ```bash
 npm install
-npm run dev
+npx next dev --webpack   # or npm run dev
 ```
 
-Open http://localhost:3000. Run `npm run build` to check the production build, then `npm start` to serve it.
+Open [http://localhost:3000](http://localhost:3000).
+
+To run the production build and server:
+
+```bash
+npm run build
+npm start
+```
+
+> Note: `package.json` uses `next build --webpack` so builds work reliably even when `node_modules` is symlinked.
 
 ## Project structure
 
 ```text
 src/
-  app/                 App Router page, root layout, and global styles
+  app/
+    layout.tsx          Root layout loading Plus Jakarta Sans via next/font/google
+    page.tsx            Server-rendered homepage composition (force-dynamic)
+    globals.css         Shared CSS tokens, hero/timeline styling, responsive rules
   components/
-    PropertySearch.tsx Interactive search UI
-    sections/          Homepage sections and footer
-  data/                Homepage content
-public/                Local static assets
+    PropertySearch.tsx  Client Component for Buy / Rent / AI search mode & form state
+    sections/           Modular homepage sections (Hero, Developers, Projects, Market,
+                        Market Intelligence, Awards, Consultation, Values, Presence,
+                        Testimonials, Past Events, Journey, Culture, Connection,
+                        Conversation, FAQs, and Footer)
+  data/
+    homepage.ts         Shared constants, trust pillars, and FAQ content
+public/
+  images/               Local Figma-exported photography and assets
 ```
 
-## Implementation
+## SSR & Architecture Explanation
 
-- `src/app/page.tsx` renders the homepage on the server. `force-dynamic` opts the route into request-time server rendering.
-- `src/components/PropertySearch.tsx` is a small Client Component for the search tabs and form state.
-- Tailwind CSS is configured through PostCSS; `src/app/globals.css` contains shared styles and responsive breakpoints.
-- The page adapts its layout for mobile, tablet and desktop, and uses semantic headings, form labels and keyboard-visible focus states.
+- **Server-Side Rendering (`src/app/page.tsx`)**: `export const dynamic = "force-dynamic"` opts the `/` route into **request-time Server-Side Rendering (SSR)**. Every request renders the full HTML for all 17 homepage sections on the server before streaming to the browser, ensuring fast First Contentful Paint and complete SEO crawlability.
+- **Selective Client Hydration**: Only interactive sections (`PropertySearch`, `ProjectsSection`, `EditorialSections`, `TestimonialsSection`, and `EventsSection`) use `"use client"` for local UI state (search mode tabs, project city/category filters, insight and event carousels, and YouTube testimonial switching). All static content sections remain pure React Server Components with zero client JS overhead.
+- **Responsive Design**: Verified without horizontal overflow across `320px`, `390px`, `768px`, `1024px`, and `1440px` viewports.
 
-## Current limitations
+## Known Limitations & Demo Scope
 
-This is a prototype, not a complete reproduction of every section in the supplied Figma. Some images are referenced from the public InvestoXpert website and may differ from the supplied design or become unavailable. The property form is a UI demo: it does not query a database or AI service. Links direct to the public site or contact information.
+- Property search, project filters, and city selection operate on curated demo data in the UI rather than a live backend database or AI search API.
+- Primary CTAs link to `#contact`, `tel:+919880083870`, `mailto:info@investoxpert.com`, Google Maps office queries, or the official InvestoXpert website (`investoxpert.com`).
+- Header/footer brand logo and YouTube testimonial embeds reference `investoxpert.com` / `youtube-nocookie.com`.
