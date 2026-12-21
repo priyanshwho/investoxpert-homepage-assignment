@@ -1,3 +1,5 @@
+import PresenceSection from "../components/sections/PresenceSection";
+import TestimonialsSection from "../components/sections/TestimonialsSection";
 import { InsightsSection, AwardsSection } from "../components/sections/EditorialSections";
 import { ConnectionSection, ConversationSection } from "../components/sections/FinalSections";
 import MarketSection from "../components/sections/MarketSection";
@@ -23,6 +25,8 @@ export default function Home() {
       <AwardsSection />
       <ConsultationSection />
       <ValuesSection />
+      <PresenceSection />
+      <TestimonialsSection />
       <JourneySection />
       <ConnectionSection />
       <ConversationSection />
