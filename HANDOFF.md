@@ -57,3 +57,5 @@ Important outstanding items:
 The previous production build passed TypeScript and Next.js compilation with the route labeled dynamic/server-rendered on demand. A browser check on the pre-final asset revision confirmed no horizontal overflow at 320, 390, 768, 1024, and 1440 px. The original office grid used external photos and revealed one missing Dubai image. This handoff revision replaces all office photos with local Figma exports and adds the remaining event and testimonial photos and consultation banner. Recheck the final revision in a browser, including image loading and all interactions.
 
 Inspect `git log --oneline` and `git status` for the exact handoff commit. Keep the README accurate and document any limitations before submission.
+
+Final handoff verification: after correcting the local image references, npm run build passed TypeScript and compilation and confirmed dynamic SSR for /. The final revision has not undergone a full browser visual or interaction review. That is the first remaining task in T3 Code.
