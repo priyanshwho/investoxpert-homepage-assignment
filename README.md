@@ -15,9 +15,9 @@ Open http://localhost:3000. Run `npm run build` to check the production build, t
 
 ## Implementation
 
-- `app/page.tsx` renders the homepage on the server. `force-dynamic` opts the route into request-time server rendering.
-- `components/PropertySearch.tsx` is a small Client Component for the search tabs and form state.
-- Tailwind CSS is configured through PostCSS; `app/globals.css` contains shared styles and responsive breakpoints.
+- `src/app/page.tsx` renders the homepage on the server. `force-dynamic` opts the route into request-time server rendering.
+- `src/components/PropertySearch.tsx` is a small Client Component for the search tabs and form state.
+- Tailwind CSS is configured through PostCSS; `src/app/globals.css` contains shared styles and responsive breakpoints.
 - The page adapts its layout for mobile, tablet and desktop, and uses semantic headings, form labels and keyboard-visible focus states.
 
 ## Current limitations
