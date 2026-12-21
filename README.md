@@ -13,6 +13,18 @@ npm run dev
 
 Open http://localhost:3000. Run `npm run build` to check the production build, then `npm start` to serve it.
 
+## Project structure
+
+```text
+src/
+  app/                 App Router page, root layout, and global styles
+  components/
+    PropertySearch.tsx Interactive search UI
+    sections/          Homepage sections and footer
+  data/                Homepage content
+public/                Local static assets
+```
+
 ## Implementation
 
 - `src/app/page.tsx` renders the homepage on the server. `force-dynamic` opts the route into request-time server rendering.
