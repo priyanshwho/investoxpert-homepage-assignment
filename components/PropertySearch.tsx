@@ -12,7 +12,7 @@ export default function PropertySearch() {
 
   function search(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    setMessage(`Showing ${type.toLowerCase()} properties${location.trim() ? ` near ${location.trim()}` : ""} to ${mode === "Rent" ? "rent" : "buy"}. Contact us for available listings.`);
+    setMessage(`Property search is a demo. Contact us to enquire about ${type.toLowerCase()} properties${location.trim() ? ` near ${location.trim()}` : ""} for ${mode === "Rent" ? "rent" : "sale"}.`);
   }
 
   return <div className="property-search">
