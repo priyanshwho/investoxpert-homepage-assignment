@@ -1,8 +1,8 @@
 const markets = [
   ["Gurgaon", "gurgaon", "₹ 16,500"],
-  ["Noida", "noida", ""],
-  ["Pune", "pune", ""],
-  ["Mumbai", "mumbai", ""],
+  ["Noida", "noida", "₹ 8,250"],
+  ["Pune", "pune", "₹ 9,200"],
+  ["Mumbai", "mumbai", "₹ 27,000"],
   ["Bangalore", "bangalore", "₹ 11,000"],
 ];
 

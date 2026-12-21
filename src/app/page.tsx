@@ -1,3 +1,5 @@
+import { InsightsSection, AwardsSection } from "../components/sections/EditorialSections";
+import { ConnectionSection, ConversationSection } from "../components/sections/FinalSections";
 import MarketSection from "../components/sections/MarketSection";
 import HeroSection from "../components/sections/HeroSection";
 import DevelopersSection from "../components/sections/DevelopersSection";
@@ -17,9 +19,13 @@ export default function Home() {
       <DevelopersSection />
       <ProjectsSection />
       <MarketSection />
-      <ValuesSection />
+      <InsightsSection />
+      <AwardsSection />
       <ConsultationSection />
+      <ValuesSection />
       <JourneySection />
+      <ConnectionSection />
+      <ConversationSection />
       <FaqSection />
       <Footer />
     </main>
