@@ -77,7 +77,7 @@ export default function PresenceSection() {
               </p>
               <div className="flex flex-wrap gap-2 mt-auto pt-2">
                 <a
-                  className="project-button !mt-0 !bg-white !text-[#19191c] border border-[#dcdce0] hover:!border-[#19191c] flex-1"
+                  className="project-button !mt-0 !bg-white !text-[#19191c] border border-[#dcdce0] hover:!border-[#19191c] flex-1 whitespace-nowrap"
                   href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`}
                   target="_blank"
                   rel="noreferrer"
