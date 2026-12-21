@@ -43,3 +43,14 @@
 .editorial-copy a{display:block;margin-top:14px}
 .editorial-all{display:block;text-align:center;background:var(--accent);color:white;padding:12px;border-radius:4px;font-size:13px;margin-top:26px}
 @media(max-width:480px){.editorial-card{grid-template-columns:1fr;gap:14px}.editorial-card img{height:210px}}
+.journey-banner{background:#071018;overflow:hidden}
+.journey-timeline{display:grid;gap:14px;position:relative}
+.timeline-row{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+.timeline-row:nth-child(even) .timeline-image{order:1}
+.timeline-image{width:100%;aspect-ratio:2/1;object-fit:cover;border-radius:6px}
+.timeline-copy{display:flex;gap:20px;align-items:start;padding:15px}
+.timeline-number{font-size:35px;color:#d52d50;font-weight:500}
+.timeline-copy h3{font-size:23px;margin-bottom:14px;font-weight:600}
+.timeline-copy strong{font-size:14px}
+.timeline-copy p{font-size:13px;color:#666;line-height:1.6;margin-top:8px}
+@media(max-width:600px){.timeline-row{grid-template-columns:1fr;gap:10px}.timeline-row:nth-child(even) .timeline-image{order:0}}

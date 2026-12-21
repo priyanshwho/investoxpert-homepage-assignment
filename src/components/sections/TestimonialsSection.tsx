@@ -1,10 +1,10 @@
 "use client";
 import { useState } from "react";
 const stories = [
-  ["Rahul & Nisha Malhotra", "Noida", "NpbmE_gLXus"],
-  ["Vikram Mehta", "Mumbai", "FLYEdaCWw5c"],
-  ["Rahul Sharma", "Gurugram", "9rMSIzerUuA"],
-  ["Rajeev Mehta", "Pune", "qay1_E1o3CE"],
+  ["Customer story 1", "Video testimonial", "NpbmE_gLXus"],
+  ["Customer story 2", "Video testimonial", "FLYEdaCWw5c"],
+  ["Customer story 3", "Video testimonial", "9rMSIzerUuA"],
+  ["Customer story 4", "Video testimonial", "qay1_E1o3CE"],
 ];
 export default function TestimonialsSection() {
   const [active,setActive] = useState(0);
