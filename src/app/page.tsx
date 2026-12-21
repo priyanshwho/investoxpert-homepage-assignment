@@ -1,3 +1,4 @@
+import MarketSection from "../components/sections/MarketSection";
 import HeroSection from "../components/sections/HeroSection";
 import DevelopersSection from "../components/sections/DevelopersSection";
 import ProjectsSection from "../components/sections/ProjectsSection";
@@ -15,6 +16,7 @@ export default function Home() {
       <HeroSection />
       <DevelopersSection />
       <ProjectsSection />
+      <MarketSection />
       <ValuesSection />
       <ConsultationSection />
       <JourneySection />
