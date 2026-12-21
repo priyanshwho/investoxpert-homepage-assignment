@@ -75,9 +75,9 @@ export default function PresenceSection() {
               <p>
                 <a href="mailto:info@investoxpert.com">✉ info@investoxpert.com</a>
               </p>
-              <div className="flex flex-wrap gap-2 mt-auto pt-2">
+              <div className="flex gap-1 mt-auto pt-2">
                 <a
-                  className="project-button !mt-0 !bg-white !text-[#19191c] border border-[#dcdce0] hover:!border-[#19191c] flex-1 whitespace-nowrap"
+                  className="project-button !mt-0 !bg-white !text-[#19191c] border border-[#dcdce0] hover:!border-[#19191c] flex-1 min-w-0 justify-center gap-1 whitespace-nowrap !px-1 !text-[10px]"
                   href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`}
                   target="_blank"
                   rel="noreferrer"
@@ -85,7 +85,7 @@ export default function PresenceSection() {
                   <span>View On Maps</span>
                   <span aria-hidden="true">📍</span>
                 </a>
-                <a className="project-button !mt-0 flex-1 justify-center whitespace-nowrap" href="#contact">
+                <a className="project-button !mt-0 flex-1 min-w-0 justify-center whitespace-nowrap !px-1 !text-[10px]" href="#contact">
                   Book Appointment
                 </a>
               </div>
